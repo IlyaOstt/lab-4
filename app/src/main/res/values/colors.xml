@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="grey_l">#D7D7D7</color>
+    <color name="grey">#525252</color>
+
+    <color name="nav_active">#FFFFFF</color>
+    <color name="nav_inactive">#BBBBBB</color>
+    <item name="nav_indicator" type="color">#33FFFFFF</item>
+
+    <item name="colorSecondaryText" type="color">#666666</item>
 </resources>
